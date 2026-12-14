@@ -1,0 +1,13 @@
+{
+  "name": "critter-meadow",
+  "description": "The Claude Workshop: a pixel-art pane showing Claude and its helpers at work, live.",
+  "owner": {
+    "name": "djdevMoo"
+  },
+  "plugins": [
+    {
+      "name": "critter-meadow",
+      "source": "./"
+    }
+  ]
+}

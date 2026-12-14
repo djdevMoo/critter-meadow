@@ -1,0 +1,20 @@
+{
+  "name": "critter-meadow",
+  "version": "0.1.0",
+  "description": "The Claude Workshop: a docked pixel-art pane where Claude and its helpers work at desks, live, one cottage per session.",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "motion": {
+      "type": "boolean",
+      "title": "Animate the workshop",
+      "description": "Workers type, blink and bob, chimneys smoke and lamps glow. Off keeps the picture still.",
+      "default": true
+    },
+    "showOtherSessions": {
+      "type": "boolean",
+      "title": "Show other sessions",
+      "description": "Show your other busy Claude Code sessions as their own cottages in the workshop.",
+      "default": true
+    }
+  }
+}
